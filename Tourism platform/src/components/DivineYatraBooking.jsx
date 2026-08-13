@@ -95,7 +95,7 @@ const ACCOMMODATION_TYPES = [
 const TRANSPORT_OPTIONS = [
   { id: 'none', name: 'No Transport Needed', inrPerDay: 0, usdPerDay: 0, desc: 'Self-arranged or local walking distance' },
   { id: 'sedan', name: 'Private Sedan (Dzire / Etios)', inrPerDay: 2200, usdPerDay: 28, desc: 'Up to 3 Pilgrims | AC Sedan with Experienced Local Driver' },
-  { id: 'suv', name: 'Luxury SUV (Innova Crysta)', inrPerDay: 4200, usdPerDay: 52, desc: 'Up to 6 Pilgrims | Premium AC SUV, Highway Tolls & Driver Stay Included' },
+  { id: 'suv', name: 'New SUV Cars', inrPerDay: 4200, usdPerDay: 52, desc: 'Up to 6 Pilgrims | Modern New AC SUV, Highway Tolls & Driver Stay Included' },
   { id: 'tempo', name: 'Tempo Traveller Bus', inrPerDay: 7800, usdPerDay: 95, desc: 'Up to 12 Pilgrims | Pushback AC Seats, Sound System & Refreshments' },
 ];
 
